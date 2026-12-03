@@ -84,6 +84,41 @@ body {
   --accent-color: var(--color-accent);
 }
 
+.cosmic-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--border-thick);
+  background-color: var(--color-bg);
+  transition: transform 0.6s cubic-bezier(0.85, 0, 0.15, 1), visibility 0.6s;
+}
+
+.cosmic-loader.loaded {
+  transform: translateY(-100%);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-content {
+  padding: 3.2rem 6.4rem;
+  border: var(--border-thick);
+  background: var(--color-accent);
+  box-shadow: var(--shadow-flat);
+  transform: rotate(-3deg);
+}
+
+.loader-title {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 6vw, 7.2rem);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
 /* Custom GFM Selection Highlights */
 ::selection {
   background: var(--color-accent);

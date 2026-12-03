@@ -10,6 +10,22 @@ inject();
 
 document.addEventListener('DOMContentLoaded', () => {
   
+  const loader = document.getElementById('cosmic-loader');
+  if (loader) {
+    let fallbackTimer;
+    const dismissLoader = () => {
+      window.clearTimeout(fallbackTimer);
+      loader.classList.add('loaded');
+    };
+
+    fallbackTimer = window.setTimeout(dismissLoader, 2000);
+    if (document.readyState === 'complete') {
+      requestAnimationFrame(dismissLoader);
+    } else {
+      window.addEventListener('load', dismissLoader, { once: true });
+    }
+  }
+
   // 1. Initialize Words Pull-Up text splitting
   initializeWordsPullUp();
   
