@@ -24,13 +24,6 @@
 
   <!-- Floating Neo-Brutalist Theme Accent selector moved to header -->
 
-  <!-- Neo-Brutalist Snappy Preloader -->
-  <div class="cosmic-loader" id="cosmic-loader">
-    <div class="loader-content">
-      <h1 class="loader-title">HAMZA TAYYAB</h1>
-    </div>
-  </div>
-
   <!-- Fixed Fullscreen Background Video (Active in all pages except Hero) -->
   <div class="background-video-wrapper">
     <video id="bg-video-others" class="bg-video" autoplay loop muted playsinline preload="auto">
@@ -91,15 +84,6 @@
     </div>
   </footer>
 
-  <!-- Scroll Progress Indicator -->
-  <div class="scroll-indicator-orbit">
-    <svg class="orbit-svg" viewBox="0 0 100 100">
-      <circle class="orbit-track" cx="50" cy="50" r="45"></circle>
-      <circle class="orbit-progress" id="orbit-progress" cx="50" cy="50" r="45"></circle>
-    </svg>
-    <div class="orbit-text" id="orbit-text">01</div>
-  </div>
-
   <!-- Snapping Resume Sections Container -->
   <main id="main-content" class="sections-container">
 
@@ -108,39 +92,10 @@
       <div class="section-content hero-layout-grid">
         <div class="hero-text-side">
           <span class="section-tag fade-up-item">BS COMPUTER SCIENCE STUDENT</span>
-          <h2 class="display-title font-display fade-up-item delay-100" data-asterisk="true">Hamza Tayyab</h2>
+          <h2 class="display-title font-display fade-up-item delay-100">Hamza Tayyab</h2>
           <p class="section-summary fade-up-item delay-200">
             FAST-NUCES Lahore. Developing at the intersection of <span class="serif-accent filter-trigger" data-target="skills" data-filter="systems">low-level systems programming</span>, <span class="serif-accent filter-trigger" data-target="projects" data-filter="ml">machine learning</span>, and <span class="serif-accent filter-trigger" data-target="projects" data-filter="graphics">interactive graphics</span>. Building scalable and efficient digital architectures.
           </p>
-        </div>
-        <div class="hero-split-line"></div>
-        <div class="hero-monitor-side fade-up-item delay-200">
-          <div class="hero-monitor-container">
-            <div class="monitor-toolbar">
-              <div class="monitor-dot dot-red"></div>
-              <div class="monitor-dot dot-yellow"></div>
-              <div class="monitor-dot dot-green"></div>
-              <span class="monitor-toolbar-title">sys://workstation.live</span>
-            </div>
-            <div id="monitor-drawer-console" class="monitor-drawer-console">
-              <div class="drawer-console-output" id="monitor-drawer-console-output"></div>
-            </div>
-            <div class="monitor-screen">
-              <video id="monitor-hero-video" class="monitor-video active" autoplay loop muted playsinline>
-                <source src="Programmer_typing_with_monitor_glow_202606092058.mp4" type="video/mp4">
-              </video>
-              <div id="monitor-console" class="monitor-console">
-                <div class="console-output" id="monitor-console-output"></div>
-              </div>
-              <div class="monitor-scanlines"></div>
-              <div class="monitor-vignette"></div>
-            </div>
-            <div class="monitor-status-bar">
-              <span class="monitor-status-dot"></span>
-              <span class="monitor-status-text">LIVE FEED — ACTIVE</span>
-              <button class="monitor-toggle-btn" id="monitor-toggle-feed">TOGGLE CONSOLE</button>
-            </div>
-          </div>
         </div>
       </div>
       <!-- Animated Scroll Indicator -->
@@ -157,32 +112,26 @@
           <div class="skills-text-side">
             <span class="section-tag fade-up-item">01 / CORE EXPERTISE</span>
             <h2 class="display-title font-display fade-up-item delay-100" style="font-size: clamp(3.6rem, 5.5vw, 7.5rem); margin-bottom: 2rem; line-height: 1.1;">Technical Matrix</h2>
-            <div class="skills-heading-separator"></div>
             <div id="skills-inspector-wrapper" style="min-height: 150px; width: 100%; margin-bottom: 2.8rem; text-align: left;">
               <p class="section-summary fade-up-item delay-200" id="skills-summary-default" style="max-width: 100%; margin: 0;">
-                Systems engineering, high-performance computing, and full-stack architecture. Hover over nodes in the interactive constellation network to map system connection pathways and expertise.
+                Systems engineering, high-performance computing, and full-stack architecture. Hover over or focus a node in the interactive constellation to explore related skills.
               </p>
               <div id="skills-inspector-content" class="inspector-panel" style="display: none;">
-                <div class="inspector-line"><span class="inspector-label">SYS://</span><span class="inspector-value val-name" id="inspect-name"></span></div>
-                <div class="inspector-line"><span class="inspector-label">LEVEL://</span><span class="inspector-value val-level" id="inspect-level"></span></div>
-                <div class="inspector-line"><span class="inspector-label">DEPLOY://</span><span class="inspector-value val-deploy" id="inspect-deploy"></span></div>
-                <div class="inspector-line"><span class="inspector-label">DESC://</span><span class="inspector-value val-desc" id="inspect-desc"></span></div>
+                <div class="inspector-line"><span class="inspector-label">SKILL</span><span class="inspector-value val-name" id="inspect-name"></span></div>
+                <div class="inspector-line"><span class="inspector-label">ABOUT</span><span class="inspector-value val-desc" id="inspect-desc"></span></div>
               </div>
             </div>
             <button class="project-action-btn fade-up-item delay-300" onclick="openDetails('skills-details')" style="margin-top: 0;">
-              <span>Verify Registry</span>
+              <span>View Skills</span>
               <div class="btn-arrow">→</div>
             </button>
           </div>
           <div class="skills-map-side fade-up-item delay-200">
             <!-- Interactive Skills Constellation -->
             <div class="skills-constellation-container" style="margin-bottom: 0;">
-              <div class="constellation-corner-decorator"></div>
-              <svg class="skills-constellation-svg" id="skills-constellation" viewBox="0 0 500 380"></svg>
-              <div class="constellation-overlay" id="constellation-overlay">
-                <div class="constellation-overlay-title" id="constellation-title">Hover a Node</div>
-                <div class="constellation-overlay-desc" id="constellation-desc">Hover over a skill node to explore the systems engineering connection pathways.</div>
-              </div>
+              <svg class="skills-constellation-svg" id="skills-constellation" viewBox="0 0 500 380" role="group" aria-labelledby="skills-constellation-title">
+                <title id="skills-constellation-title">Interactive technical skills constellation</title>
+              </svg>
             </div>
           </div>
         </div>
@@ -205,7 +154,7 @@
             <h4 class="card-title font-display">EcoTrack Platform</h4>
             <p class="card-desc">Waste routing, logistics tracking, and NGO-focused cooperation platform using Node.js, JS, and secure SQL databases.</p>
             <div class="card-action">
-              <span>Inspect Architecture</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -216,7 +165,7 @@
             <h4 class="card-title font-display">Retro Car Game</h4>
             <p class="card-desc">Three-lane racing arcade written from scratch in raw 16-bit Assembly with direct BIOS hardware rendering.</p>
             <div class="card-action">
-              <span>Inspect Assembly</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -227,7 +176,7 @@
             <h4 class="card-title font-display">PakistanHub</h4>
             <p class="card-desc">A high-performance, localized social network desktop clone built from scratch in C++ and SFML with custom glassmorphism rendering.</p>
             <div class="card-action">
-              <span>Inspect Application</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -238,7 +187,7 @@
             <h4 class="card-title font-display">Space Shooter</h4>
             <p class="card-desc">Classic 2D retro space shooter built in C++ that renders directly inside the Windows console client area using double-buffered GDI.</p>
             <div class="card-action">
-              <span>Launch Game</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -249,7 +198,7 @@
             <h4 class="card-title font-display">CrimeMind NLP</h4>
             <p class="card-desc">End-to-end NLP & machine learning pipeline deploying statistical baselines, BiLSTM networks, and fine-tuned DistilBERT transformers.</p>
             <div class="card-action">
-              <span>Inspect Architecture</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -260,7 +209,7 @@
             <h4 class="card-title font-display">AUTO INSURANCE ARCHITECTURE</h4>
             <p class="card-desc">A C++ system strictly enforcing SOLID principles and behavioral patterns. Utilizes dynamic runtime polymorphism for role actions, and decouples the Data Access Layer using template-driven functional callbacks to completely isolate file-handling invariants.</p>
             <div class="card-action">
-              <span>INSPECT PATTERNS</span>
+              <span>Project Details</span>
               <span class="card-arrow">→</span>
             </div>
           </div>
@@ -273,7 +222,6 @@
     <section id="experience" class="resume-section">
       <div class="section-content flex-center">
         <span class="section-tag fade-up-item">03 / ENGAGEMENTS</span>
-        <div class="experience-badge-separator"></div>
         <h2 class="display-title font-display fade-up-item delay-100">Workflow & Design</h2>
         <p class="section-summary fade-up-item delay-200">
           Low-level operating systems optimization, structural software architecture design, and commercial feasibility studies.
@@ -299,7 +247,7 @@
           </div>
         </div>
         <button class="project-action-btn fade-up-item delay-300" onclick="openDetails('exp-details')">
-          <span>Verify Workflow</span>
+          <span>Experience Details</span>
           <div class="btn-arrow">→</div>
         </button>
       </div>
@@ -308,12 +256,10 @@
     <!-- Section 8: Education & Honors -->
     <section id="education" class="resume-section">
       <div class="section-content flex-center">
-        <!-- Watermark behind heading -->
-        <div class="milestones-watermark">04</div>
         <span class="section-tag fade-up-item">04 / MILESTONES</span>
         <h2 class="display-title font-display fade-up-item delay-100">Professional Milestones</h2>
         <p class="section-summary fade-up-item delay-200">
-          Academic foundation at FAST-NUCES, Beaconhouse schooling, certifications, and advanced hardware environment optimizations.
+          Academic foundation at FAST-NUCES and Beaconhouse.
         </p>
         <div class="milestones-timeline fade-up-item delay-250">
           <!-- Item 1 -->
@@ -335,7 +281,7 @@
           </div>
         </div>
         <button class="project-action-btn fade-up-item delay-300" onclick="openDetails('edu-details')">
-          <span>Open Registry</span>
+          <span>Education Details</span>
           <div class="btn-arrow">→</div>
         </button>
       </div>
@@ -348,11 +294,8 @@
         <div class="contact-layout-grid fade-up-item delay-250">
           <!-- Left side: editorial content (no card wrapper) -->
           <div class="contact-info-panel">
-            <!-- Watermark behind heading, aligned left -->
-            <div class="milestones-watermark contact-watermark">05</div>
-            
-            <span class="section-tag fade-up-item">05 / COMMUNICATION SOCKET</span>
-            <h2 class="display-title font-display fade-up-item delay-100">Contact Socket</h2>
+            <span class="section-tag fade-up-item">05 / CONTACT</span>
+            <h2 class="display-title font-display fade-up-item delay-100">Get in Touch</h2>
             
             <p class="section-summary fade-up-item delay-200">
               Get in touch for collaboration opportunities, project inquiries, or any general questions. I look forward to connecting with you.
@@ -401,7 +344,7 @@
             
             <div class="form-group">
               <label for="form-message" class="form-label">MESSAGE <span class="required-star">*</span></label>
-              <textarea id="form-message" name="message" class="form-textarea" placeholder="Type your transmission details here..." required minlength="10"></textarea>
+              <textarea id="form-message" name="message" class="form-textarea" placeholder="Type your message here..." required minlength="10"></textarea>
             </div>
             
             <button type="submit" id="contact-submit-btn" class="project-action-btn submit-btn">
@@ -466,32 +409,6 @@
               <li>Zero dependencies; pure low-level logic</li>
             </ul>
           </div>
-          <div class="info-block">
-            <h4>Live Assembly Engine</h4>
-            <div class="retro-terminal" id="retro-terminal">
-              <div class="terminal-header">
-                <span>IBM PC DOS Version 3.30</span>
-                <div class="terminal-indicator">
-                  <div class="terminal-dot"></div>
-                  <span>ONLINE</span>
-                </div>
-              </div>
-              <div class="terminal-body" id="terminal-body">
-                <div class="terminal-line">C:\>_</div>
-              </div>
-              <div class="terminal-input-row">
-                <span class="terminal-prompt">C:\></span>
-                <span class="terminal-cursor"></span>
-              </div>
-              <div class="terminal-chips">
-                <div class="terminal-chip" data-cmd="help">HELP</div>
-                <div class="terminal-chip" data-cmd="boot">BOOT GAME</div>
-                <div class="terminal-chip" data-cmd="view font">VIEW FONT</div>
-                <div class="terminal-chip" data-cmd="interrupts">LIST INTERRUPTS</div>
-                <div class="terminal-chip" data-cmd="clear">CLS</div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -508,12 +425,6 @@
       <div class="drawer-body">
         <div class="info-grid">
           
-          <div class="technical-spec-sheet">
-            <div><strong>[SPEC_ID://OOAD_ENFORCEMENT]</strong></div>
-            <div>PATTERN // TEMPLATE METHOD PIPELINE ACTIVE</div>
-            <div>COMPLIANCE // SOLID / LISKOV SUBSTITUTION / DRY</div>
-          </div>
-
           <div class="info-block">
             <h4>A. The Template Method Pattern via Functional Callbacks</h4>
             <p><strong>The Code Evidence (<code>CsvHelper.h</code>):</strong> Your <code>readAll</code> method uses a generic template <code>T</code> paired with a lambda parser function: <code>std::function&lt;T(std::stringstream&amp;)&gt; parser</code>.</p>
@@ -548,12 +459,6 @@
       <div class="drawer-body">
         <div class="info-grid">
           
-          <div class="technical-spec-sheet">
-            <div><strong>[SPEC_ID://PAKISTAN_HUB_SFML]</strong></div>
-            <div>GRAPHICS // SFML 2.5+ HARDWARE RENDER SYSTEM ACTIVE</div>
-            <div>THEME // NAVY DEEP (#0D1117) & PAKISTAN GREEN (#00A651)</div>
-          </div>
-
           <div class="info-block">
             <h4>Core Architecture</h4>
             <p>PakistanHub is a localized, interactive social network clone built entirely in Object-Oriented C++17 on top of the Simple and Fast Multimedia Library (SFML 2.5+). It brings modern web-like design aesthetics, including custom glassmorphic rendering and smooth layout transitions, to a native desktop environment.</p>
@@ -594,12 +499,6 @@
       <div class="drawer-body">
         <div class="info-grid">
           
-          <div class="technical-spec-sheet">
-            <div><strong>[SPEC_ID://SPACE_SHOOTER_GDI]</strong></div>
-            <div>RENDERER // DOUBLE-BUFFERED WINDOWS GDI IN CONSOLE</div>
-            <div>PERSISTENCE // LOCAL HIGH SCORES (SCORES.TXT)</div>
-          </div>
-
           <div class="info-block">
             <h4>Core Architecture</h4>
             <p>A classic 2D retro-style Space Shooter game built entirely in C++ that renders graphics directly inside the Windows console client area. By bypassing standard terminal text limits and utilizing Windows GDI (Graphics Device Interface), the project achieves smooth frame rates and double-buffered graphics inside a CLI environment.</p>
@@ -730,7 +629,6 @@
               <span class="skill-pill">Linux (Ubuntu)</span>
               <span class="skill-pill">MySQL Engine</span>
               <span class="skill-pill">Git / GitHub</span>
-              <span class="skill-pill">Dual-Boot Workstation Optimization</span>
             </div>
           </div>
         </div>
@@ -760,10 +658,6 @@
               </li>
             </ul>
           </div>
-          <div class="info-block">
-            <h4>Entrepreneurial Studies</h4>
-            <p>Conducted extensive market feasibility and financial planning research for sports facility setups.</p>
-          </div>
         </div>
       </div>
     </div>
@@ -791,66 +685,6 @@
                 <span>Advanced Levels (A-Levels) & Ordinary Levels (O-Levels)</span>
               </li>
             </ul>
-          </div>
-          <div class="info-block">
-            <h4>Certifications & Lab Environment</h4>
-            <ul class="milestone-list">
-
-              <li>
-                <strong>Workstation Optimization</strong>
-                <span>Specialized in managing high-performance workstations (HP ZBook models) in optimized dual-boot Linux environments to speed up compilation times by 40%.</span>
-              </li>
-            </ul>
-          </div>
-          <div class="info-block">
-            <h4>HP ZBook Workstation Telemetry</h4>
-            <div class="workstation-diagnostic-panel">
-              <div class="diagnostic-header">
-                <span class="diagnostic-title">Host: fast-nuces-workstation</span>
-                <div class="diagnostic-status">
-                  <span class="status-dot-pulse"></span>
-                  <span>LINUX RUNNING</span>
-                </div>
-              </div>
-              <div class="diagnostic-grid">
-                <div class="diagnostic-card">
-                  <h6>Compiler Yield</h6>
-                  <div class="stat-value-container">
-                    <span class="stat-num" id="stat-compile">42.5</span>
-                    <span class="stat-unit">KLOC/s</span>
-                  </div>
-                  <div class="stat-progress-container">
-                    <div class="stat-progress-bar" id="compile-progress" style="width: 75%"></div>
-                  </div>
-                </div>
-                <div class="diagnostic-card">
-                  <h6>Core Temperature</h6>
-                  <div class="stat-value-container">
-                    <span class="stat-num" id="stat-temp">48</span>
-                    <span class="stat-unit">°C</span>
-                  </div>
-                  <div class="stat-progress-container">
-                    <div class="stat-progress-bar" id="temp-progress" style="width: 48%; background: linear-gradient(90deg, #00f3ff, #ff2a5f);"></div>
-                  </div>
-                </div>
-                <div class="diagnostic-card" style="grid-column: span 2">
-                  <h6>System Memory Yield (GCC Buffer Allocation)</h6>
-                  <div class="stat-value-container">
-                    <span class="stat-num" id="stat-mem">3.12</span>
-                    <span class="stat-unit">GB / 32 GB</span>
-                  </div>
-                  <div class="stat-progress-container">
-                    <div class="stat-progress-bar" id="mem-progress" style="width: 10%"></div>
-                  </div>
-                </div>
-                <div class="diagnostic-card" style="grid-column: span 2">
-                  <h6>Thread Vector Core Scheduler Load (16 Cores)</h6>
-                  <div class="thread-vis" id="thread-vis">
-                    <!-- 16 threads dynamic -->
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
